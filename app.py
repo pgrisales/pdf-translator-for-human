@@ -30,14 +30,7 @@ TRANSLATORS = {
 
 # Target language options for ChatGPT
 LANGUAGE_OPTIONS = {
-    "简体中文": "zh-CN",
-    "繁體中文": "zh-TW",
-    "English": "en",
-    "日本語": "ja",
-    "한국어": "ko",
-    "Español": "es",
-    "Français": "fr",
-    "Deutsch": "de",
+    "Portuguese": "pt",
 }
 
 # Add source language options
@@ -356,7 +349,7 @@ def translate_all_pages(
         garbage=4,
         deflate=True,
         clean=True,
-        linear=True
+        #linear=True to avoid errors in pdf generation
     )
     
     return output_doc
